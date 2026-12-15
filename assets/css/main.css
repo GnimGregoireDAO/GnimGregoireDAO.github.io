@@ -754,6 +754,20 @@ code {
 .plates--bimy .plate--lead { grid-column: 1 / -1; }
 .plates--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .plates--single { max-width: 52rem; }
+.plates--phineas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plates--phineas .plate--lead { grid-column: 1 / -1; }
+.plates--phineas-mobile {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 54rem;
+  justify-content: center;
+  margin-inline: auto;
+}
+.plates--phineas-mobile .plate img { aspect-ratio: auto; object-fit: contain; }
+.entry .screens-heading {
+  margin-top: 2.75rem;
+  font-size: 1.35rem;
+  letter-spacing: 0;
+}
 
 .plate a {
   display: block;
@@ -1124,7 +1138,9 @@ code {
   .facts { grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
   .facts dd + dt { margin-top: 1rem; }
   .plates--bimy,
-  .plates--pair { grid-template-columns: minmax(0, 1fr); }
+  .plates--pair,
+  .plates--phineas,
+  .plates--phineas-mobile { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---------- Points de rupture ---------- */

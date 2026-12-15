@@ -406,6 +406,37 @@ export const entries = {
                 <dt>Technologies</dt>
                 <dd className={"stack"}>React&nbsp;· ASP.NET&nbsp;Core&nbsp;· PostgreSQL&nbsp;· Clerk&nbsp;· SignalR&nbsp;· GitLab&nbsp;CI&nbsp;· Heroku&nbsp;· Cloudflare&nbsp;Pages</dd>
               </dl>
+              <h4 className={"screens-heading"}>Aperçu de l'application</h4>
+              <div className={"plates plates--phineas"}>
+                <figure className={"plate plate--lead"}>
+                  <a href={"assets/img/projects/phineas-dashboard.webp"} target={"_blank"} rel={"noopener"}><img src={"assets/img/projects/phineas-dashboard.webp"} width={"1847"} height={"1100"} loading={"lazy"} decoding={"async"} alt={"Tableau de bord Phineas avec le résumé des véhicules par statut et l'activité récente."} /><span className={"sr-only"}> (agrandir dans un nouvel onglet)</span></a>
+                  <figcaption><span className={"plate-no"}>Pl. I</span> Tableau de bord</figcaption>
+                </figure>
+                <figure className={"plate"}>
+                  <a href={"assets/img/projects/phineas-inventory.webp"} target={"_blank"} rel={"noopener"}><img src={"assets/img/projects/phineas-inventory.webp"} width={"1831"} height={"1092"} loading={"lazy"} decoding={"async"} alt={"Inventaire Phineas avec recherche, filtres et liste des véhicules."} /><span className={"sr-only"}> (agrandir dans un nouvel onglet)</span></a>
+                  <figcaption><span className={"plate-no"}>Pl. II</span> Inventaire</figcaption>
+                </figure>
+                <figure className={"plate"}>
+                  <a href={"assets/img/projects/phineas-messages-desktop.webp"} target={"_blank"} rel={"noopener"}><img src={"assets/img/projects/phineas-messages-desktop.webp"} width={"1863"} height={"1090"} loading={"lazy"} decoding={"async"} alt={"Messagerie interne Phineas, avec une conversation privée et les options d'appel audio et vidéo."} /><span className={"sr-only"}> (agrandir dans un nouvel onglet)</span></a>
+                  <figcaption><span className={"plate-no"}>Pl. III</span> Messagerie sur ordinateur</figcaption>
+                </figure>
+              </div>
+              <h4 className={"screens-heading"}>Sur mobile</h4>
+              <div className={"plates plates--phineas-mobile"}>
+                <figure className={"plate"}>
+                  <a href={"assets/img/projects/phineas-login-mobile.webp"} target={"_blank"} rel={"noopener"}><img src={"assets/img/projects/phineas-login-mobile.webp"} width={"573"} height={"1051"} loading={"lazy"} decoding={"async"} alt={"Écran de connexion mobile de Phineas avec choix de langue et options d'authentification."} /><span className={"sr-only"}> (agrandir dans un nouvel onglet)</span></a>
+                  <figcaption><span className={"plate-no"}>Pl. IV</span> Connexion</figcaption>
+                </figure>
+                <figure className={"plate"}>
+                  <a href={"assets/img/projects/phineas-messages-mobile.webp"} target={"_blank"} rel={"noopener"}><img src={"assets/img/projects/phineas-messages-mobile.webp"} width={"550"} height={"1070"} loading={"lazy"} decoding={"async"} alt={"Version mobile de la messagerie Phineas, avec la liste des conversations."} /><span className={"sr-only"}> (agrandir dans un nouvel onglet)</span></a>
+                  <figcaption><span className={"plate-no"}>Pl. V</span> Messagerie</figcaption>
+                </figure>
+                <figure className={"plate"}>
+                  <a href={"assets/img/projects/phineas-vehicle-mobile.webp"} target={"_blank"} rel={"noopener"}><img src={"assets/img/projects/phineas-vehicle-mobile.webp"} width={"598"} height={"1062"} loading={"lazy"} decoding={"async"} alt={"Version mobile d'une fiche véhicule Phineas avec statut, kilométrage et détails."} /><span className={"sr-only"}> (agrandir dans un nouvel onglet)</span></a>
+                  <figcaption><span className={"plate-no"}>Pl. VI</span> Fiche véhicule</figcaption>
+                </figure>
+              </div>
+              <p className={"plates-note"}>Noms et identifiants visibles masqués dans les captures.</p>
               <p className={"links"}><a className={"ext"} href={"https://phineas-83e.pages.dev"} target={"_blank"} rel={"noopener"}>Ouvrir Phineas (connexion requise)<span className={"sr-only"}> (nouvel onglet)</span></a></p>
             </article>),
 };
