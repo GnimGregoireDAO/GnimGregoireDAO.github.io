@@ -62,7 +62,7 @@ export default function Content({ scrolled, heroInteraction, finderInteraction, 
       <div className={"wrap"}>
         <div className={"atlas-head"}>
           <h2 id={"projets-title"}>Fiches d'étoiles</h2>
-          <p className={"section-lead"}>Six projets, du produit que je construis seul aux applications réalisées en équipe. Pour chacun : le contexte, mon rôle, ce que j'ai fait et où en est le projet.</p>
+          <p className={"section-lead"}>Sept projets, du produit que je construis seul aux applications réalisées en équipe. Pour chacun : le contexte, mon rôle, ce que j'ai fait et où en est le projet.</p>
         </div>
 
         <div className={"atlas-body"}>
@@ -91,12 +91,12 @@ export default function Content({ scrolled, heroInteraction, finderInteraction, 
               <ul className="stack-projects">
                 <li><strong>Java · Spring Boot</strong><span><a href="#iga">IGA</a>, <a href="#manara">CRM Manara</a>, <a href="#bimy">Bimy</a></span></li>
                 <li><strong>Angular · TypeScript</strong><span><a href="#iga">IGA</a>, <a href="#manara">CRM Manara</a></span></li>
-                <li><strong>C# · ASP.NET Core</strong><span><a href="#kaypic">KayPic</a></span></li>
+                <li><strong>C# · ASP.NET Core</strong><span><a href="#kaypic">KayPic</a>, <a href="#phineas">Phineas</a></span></li>
                 <li><strong>Astro · TypeScript</strong><span><a href="#gdg">GDG Productions</a>, <a href="#bimy">Bimy</a></span></li>
               </ul>
             </td></tr>
             <tr><th scope={"row"}>Livraison et qualité</th><td><p>GitLab CI/CD : tests avec <code>mvn verify</code> et rapports JUnit, analyse SAST, détection de secrets et image Docker sur <a href="#manara">CRM Manara</a>. Analyse statique avec SonarQube.</p></td></tr>
-            <tr><th scope={"row"}>Aussi utilisé</th><td><p>Python, PHP, React, JavaScript, SQL, Kotlin, Android, PostgreSQL, MySQL, Git et Firebase.</p></td></tr>
+            <tr><th scope={"row"}>Aussi utilisé</th><td><p>Python, PHP, <a href="#phineas">React</a>, JavaScript, SQL, Kotlin, Android, PostgreSQL, MySQL, Git et Firebase.</p></td></tr>
           </tbody>
         </table>
       </div>

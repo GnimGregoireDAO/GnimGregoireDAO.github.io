@@ -1,5 +1,5 @@
 import React from "react";
-const projectOrder = ["gdg", "iga", "kaypic", "manara", "bimy", "invite-me"];
+const projectOrder = ["gdg", "iga", "kaypic", "manara", "phineas", "bimy", "invite-me"];
 export const projects = [
   { id: "bimy", greek: "α", name: "Bimy", className: "star star--variable", transform: "translate(720 150)", label: "Alpha, Bimy : projet solo en cours. Ouvrir la fiche", glyph: <>
             <circle className={"hit"} r={"44"}></circle>
@@ -48,6 +48,14 @@ export const projects = [
             <text className={"lbl-full"} x={"0"} y={"-48"} textAnchor={"middle"}><tspan className={"greek"}>ζ</tspan> Invite-Me</text>
             <text className={"sub"} x={"0"} y={"-26"} textAnchor={"middle"}>Événements · Android</text>
             <text className={"lbl-short"} x={"0"} y={"-34"} textAnchor={"middle"}><tspan className={"greek"}>ζ</tspan></text>
+          </> },
+  { id: "phineas", greek: "η", name: "Phineas", className: "star star--double", transform: "translate(200 370)", label: "Êta, Phineas : projet d'équipe. Ouvrir la fiche", glyph: <>
+            <circle className={"hit"} r={"44"}></circle>
+            <circle className={"focus-ring"} r={"26"}></circle>
+            <g className={"glyph"}><line className={"bar"} x1={"-16"} x2={"16"} y1={"0"} y2={"0"}></line><circle className={"core"} r={"6.5"}></circle></g>
+            <text className={"lbl-full"} x={"0"} y={"40"} textAnchor={"middle"}><tspan className={"greek"}>η</tspan> Phineas</text>
+            <text className={"sub"} x={"0"} y={"62"} textAnchor={"middle"}>Gestion automobile · équipe</text>
+            <text className={"lbl-short"} x={"0"} y={"-34"} textAnchor={"middle"}><tspan className={"greek"}>η</tspan></text>
           </> },
 ].sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id));
 export const lines = [
@@ -116,6 +124,28 @@ export const lines = [
     "y2": "500",
     "pathlength": "1",
     "style": "--i:5"
+  },
+  {
+    "class": "c-line",
+    "data-a": "invite-me",
+    "data-b": "phineas",
+    "x1": "120",
+    "y1": "560",
+    "x2": "200",
+    "y2": "370",
+    "pathlength": "1",
+    "style": "--i:6"
+  },
+  {
+    "class": "c-line",
+    "data-a": "phineas",
+    "data-b": "gdg",
+    "x1": "200",
+    "y1": "370",
+    "x2": "480",
+    "y2": "300",
+    "pathlength": "1",
+    "style": "--i:7"
   }
 ];
 export const entries = {
@@ -347,5 +377,34 @@ export const entries = {
                 <dd className={"stack"}>Kotlin&nbsp;· Android&nbsp;SDK&nbsp;35&nbsp;· MVVM&nbsp;· Room&nbsp;· Coroutines</dd>
               </dl>
               <p className={"links"}><a className={"ext"} href={"https://github.com/GnimGregoireDAO/Invite-Me"} target={"_blank"} rel={"noopener"}>Code source sur GitHub<span className={"sr-only"}> (nouvel onglet)</span></a></p>
+            </article>),
+  "phineas": (<article id={"phineas"} className={"entry entry--team"} data-star={"phineas"} aria-labelledby={"phineas-title"}>
+              <header className={"entry-head"}>
+                <h3 id={"phineas-title"}><span className={"greek"}>η</span> Phineas</h3>
+                <p className={"entry-tagline"}>Application Web de gestion d'une concession automobile, développée en équipe dans le cadre d'un projet scolaire.</p>
+                <ul className={"marks"} aria-label={"Repères du projet"}>
+                  <li><svg viewBox={"-20 -12 40 24"} aria-hidden={"true"}><line className={"bar"} x1={"-15"} x2={"15"}></line><circle className={"core"} r={"6"}></circle></svg>Projet d'équipe</li>
+                  <li>Version déployée</li>
+                </ul>
+              </header>
+              <dl className={"facts"}>
+                <dt>Contexte</dt>
+                <dd>Phineas rassemble les opérations d'une concession : inventaire de véhicules, dossiers clients, transactions, documents et communications internes.</dd>
+                <dt>Mon rôle</dt>
+                <dd>Contributions ciblées à la disponibilité en production, à la confidentialité et au diagnostic de la messagerie; je n'ai pas développé le produit seul.</dd>
+                <dt>Ce que j'ai fait</dt>
+                <dd>
+                  <ul className={"dots"}>
+                    <li>Désactivé en production la génération d'annonces, l'assistant d'inventaire et la traduction automatique qui dépendaient du serveur IA du projet scolaire; ajouté des avis d'indisponibilité et maintenu la rédaction manuelle.</li>
+                    <li>Ajouté une page de confidentialité en français, anglais et espagnol. Les coordonnées du responsable, les fournisseurs et d'autres éléments organisationnels restent à valider; cette page ne certifie pas la conformité à la Loi 25.</li>
+                    <li>Diagnostiqué des erreurs SQLSTATE 42P01 liées à des tables absentes; appliqué les migrations EF Core de messagerie et d'appels, puis rendu leur exécution au démarrage durable dans le déploiement.</li>
+                  </ul>
+                </dd>
+                <dt>État</dt>
+                <dd>API et interface redéployées; smoke test réussi. L'envoi et la réception de messages authentifiés n'ont pas encore été testés de bout en bout avec un compte réel.</dd>
+                <dt>Technologies</dt>
+                <dd className={"stack"}>React&nbsp;· Vite&nbsp;· ASP.NET&nbsp;Core&nbsp;· .NET&nbsp;10&nbsp;· PostgreSQL&nbsp;· Entity&nbsp;Framework&nbsp;Core&nbsp;· Clerk&nbsp;· SignalR&nbsp;· GitLab&nbsp;CI&nbsp;· Heroku&nbsp;· Cloudflare&nbsp;Pages</dd>
+              </dl>
+              <p className={"links"}><a className={"ext"} href={"https://phineas-83e.pages.dev"} target={"_blank"} rel={"noopener"}>Ouvrir Phineas (connexion requise)<span className={"sr-only"}> (nouvel onglet)</span></a></p>
             </article>),
 };

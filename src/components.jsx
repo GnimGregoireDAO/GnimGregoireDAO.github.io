@@ -41,7 +41,7 @@ export function StarMap({ variant, interaction, current }) {
   return (
     <svg id={decorative ? undefined : "sky-map"} className={`map map--${variant}`}
       viewBox="0 90 1000 590" role={decorative ? undefined : "group"}
-      aria-label={decorative ? undefined : "Carte des projets : six étoiles reliées en constellation"}
+      aria-label={decorative ? undefined : `Carte des projets : ${projects.length} étoiles reliées en constellation`}
       aria-hidden={decorative ? "true" : undefined} focusable={decorative ? "false" : undefined}>
       <g className="c-lines" aria-hidden="true">
         {lines.map((line, i) => (
