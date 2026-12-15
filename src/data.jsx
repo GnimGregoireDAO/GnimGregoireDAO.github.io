@@ -391,23 +391,20 @@ export const entries = {
                 <dt>Contexte</dt>
                 <dd>Phineas rassemble les opérations d'une concession : inventaire de véhicules, dossiers clients, transactions, documents et communications internes.</dd>
                 <dt>Mon rôle</dt>
-                <dd>Dans l'équipe, j'ai construit plusieurs fondations et fonctionnalités du produit, du backend et de l'interface jusqu'aux tests et au déploiement. L'historique GitLab distingue ces contributions du travail de mes coéquipiers.</dd>
+                <dd>Contributions à l'architecture et à des fonctionnalités clés, du backend aux écrans, aux tests et au déploiement.</dd>
                 <dt>Ce que j'ai fait</dt>
                 <dd>
                   <ul className={"dots"}>
-                    <li>Mis en place des fondations du backend ASP.NET Core et du frontend React, le modèle de domaine et le flux d'authentification Clerk; contribué à la synchronisation des profils et à la gestion des rôles par un directeur.</li>
-                    <li>Développé plusieurs parties de l'inventaire, de l'API aux écrans : recherche paginée, listes et fiches de véhicules, création et modification, recherche multi-termes, ainsi que normalisation des marques, modèles, défauts et emplacements.</li>
-                    <li>Ajouté le suivi des transitions et de l'historique des statuts, l'étiquetage et le scan QR, puis les mises à jour du tableau de bord en temps réel avec SignalR.</li>
-                    <li>Écrit des tests d'acceptation API et des tests de règles et de flux en temps réel, avec mesure de couverture; contribué à la CI GitLab et à la configuration de déploiement sur Heroku et Cloudflare Pages.</li>
-                    <li>Contribué à l'assistant de recherche de véhicules et aux fonctions de génération de textes; lorsque le serveur IA du projet scolaire n'est plus disponible, désactivé en production l'assistant, la génération et la traduction automatique, avec des avis explicatifs et la rédaction manuelle maintenue.</li>
-                    <li>Ajouté une page de confidentialité en français, anglais et espagnol. Les coordonnées du responsable, les fournisseurs et d'autres éléments organisationnels restent à valider; cette page ne certifie pas la conformité à la Loi 25.</li>
-                    <li>Diagnostiqué les erreurs SQLSTATE 42P01 liées à des tables absentes; appliqué les migrations EF Core de messagerie et d'appels, puis rendu leur exécution au démarrage durable dans le déploiement.</li>
+                    <li>Contribué aux fondations ASP.NET Core et React, à l'authentification Clerk et à la gestion des rôles.</li>
+                    <li>Développé des fonctions d'inventaire et de gestion des véhicules, dont les API, la recherche, les statuts, les codes QR et le suivi en temps réel avec SignalR.</li>
+                    <li>Ajouté des tests d'acceptation et contribué à la CI et aux déploiements.</li>
+                    <li>Adapté la production à l'indisponibilité des fonctions IA; ajouté une politique de confidentialité trilingue (sans revendiquer la conformité à la Loi 25) et assuré les migrations de la messagerie.</li>
                   </ul>
                 </dd>
                 <dt>État</dt>
-                <dd>API et interface redéployées; smoke test réussi. L'envoi et la réception de messages authentifiés n'ont pas encore été testés de bout en bout avec un compte réel.</dd>
+                <dd>Déployé; la messagerie authentifiée reste à valider de bout en bout.</dd>
                 <dt>Technologies</dt>
-                <dd className={"stack"}>React&nbsp;· Vite&nbsp;· ASP.NET&nbsp;Core&nbsp;· .NET&nbsp;10&nbsp;· PostgreSQL&nbsp;· Entity&nbsp;Framework&nbsp;Core&nbsp;· Clerk&nbsp;· SignalR&nbsp;· GitLab&nbsp;CI&nbsp;· Heroku&nbsp;· Cloudflare&nbsp;Pages</dd>
+                <dd className={"stack"}>React&nbsp;· ASP.NET&nbsp;Core&nbsp;· PostgreSQL&nbsp;· Clerk&nbsp;· SignalR&nbsp;· GitLab&nbsp;CI&nbsp;· Heroku&nbsp;· Cloudflare&nbsp;Pages</dd>
               </dl>
               <p className={"links"}><a className={"ext"} href={"https://phineas-83e.pages.dev"} target={"_blank"} rel={"noopener"}>Ouvrir Phineas (connexion requise)<span className={"sr-only"}> (nouvel onglet)</span></a></p>
             </article>),
