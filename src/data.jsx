@@ -391,13 +391,17 @@ export const entries = {
                 <dt>Contexte</dt>
                 <dd>Phineas rassemble les opérations d'une concession : inventaire de véhicules, dossiers clients, transactions, documents et communications internes.</dd>
                 <dt>Mon rôle</dt>
-                <dd>Contributions ciblées à la disponibilité en production, à la confidentialité et au diagnostic de la messagerie; je n'ai pas développé le produit seul.</dd>
+                <dd>Dans l'équipe, j'ai construit plusieurs fondations et fonctionnalités du produit, du backend et de l'interface jusqu'aux tests et au déploiement. L'historique GitLab distingue ces contributions du travail de mes coéquipiers.</dd>
                 <dt>Ce que j'ai fait</dt>
                 <dd>
                   <ul className={"dots"}>
-                    <li>Désactivé en production la génération d'annonces, l'assistant d'inventaire et la traduction automatique qui dépendaient du serveur IA du projet scolaire; ajouté des avis d'indisponibilité et maintenu la rédaction manuelle.</li>
+                    <li>Mis en place des fondations du backend ASP.NET Core et du frontend React, le modèle de domaine et le flux d'authentification Clerk; contribué à la synchronisation des profils et à la gestion des rôles par un directeur.</li>
+                    <li>Développé plusieurs parties de l'inventaire, de l'API aux écrans : recherche paginée, listes et fiches de véhicules, création et modification, recherche multi-termes, ainsi que normalisation des marques, modèles, défauts et emplacements.</li>
+                    <li>Ajouté le suivi des transitions et de l'historique des statuts, l'étiquetage et le scan QR, puis les mises à jour du tableau de bord en temps réel avec SignalR.</li>
+                    <li>Écrit des tests d'acceptation API et des tests de règles et de flux en temps réel, avec mesure de couverture; contribué à la CI GitLab et à la configuration de déploiement sur Heroku et Cloudflare Pages.</li>
+                    <li>Contribué à l'assistant de recherche de véhicules et aux fonctions de génération de textes; lorsque le serveur IA du projet scolaire n'est plus disponible, désactivé en production l'assistant, la génération et la traduction automatique, avec des avis explicatifs et la rédaction manuelle maintenue.</li>
                     <li>Ajouté une page de confidentialité en français, anglais et espagnol. Les coordonnées du responsable, les fournisseurs et d'autres éléments organisationnels restent à valider; cette page ne certifie pas la conformité à la Loi 25.</li>
-                    <li>Diagnostiqué des erreurs SQLSTATE 42P01 liées à des tables absentes; appliqué les migrations EF Core de messagerie et d'appels, puis rendu leur exécution au démarrage durable dans le déploiement.</li>
+                    <li>Diagnostiqué les erreurs SQLSTATE 42P01 liées à des tables absentes; appliqué les migrations EF Core de messagerie et d'appels, puis rendu leur exécution au démarrage durable dans le déploiement.</li>
                   </ul>
                 </dd>
                 <dt>État</dt>
