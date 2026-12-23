@@ -437,6 +437,6 @@ export const entries = {
                 </figure>
               </div>
               <p className={"plates-note"}>Noms et identifiants visibles masqués dans les captures.</p>
-              <p className={"links"}><a className={"ext"} href={"https://phineas-83e.pages.dev"} target={"_blank"} rel={"noopener"}>Ouvrir Phineas (connexion requise)<span className={"sr-only"}> (nouvel onglet)</span></a></p>
+              <p className={"links"}><a className={"ext"} href={"https://phineas-83e.pages.dev"} target={"_blank"} rel={"noopener"}>Ouvrir Phineas (connexion requise)<span className={"sr-only"}> (nouvel onglet)</span></a> <a className={"ext"} href={"https://github.com/GnimGregoireDAO/Phineas"} target={"_blank"} rel={"noopener"}>Code source sur GitHub<span className={"sr-only"}> (nouvel onglet)</span></a></p>
             </article>),
 };
